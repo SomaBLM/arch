@@ -51,6 +51,8 @@ ln -sf /usr/share/zoneinfo/$(curl -s http://ip-api.com/line?fields=timezone) /et
 hwclock --systohc
 sed -i "s/#en_US.UTF-8 UTF-8/en_US.UTF-8 UTF-8/g" /etc/locale.gen
 echo "LANG=en_US.UTF-8" > /etc/locale.conf
+echo "LANG=ja_JP.UTF-8" > /etc/locale.conf
+echo "LANG=ru_RU.UTF-8" > /etc/locale.conf
 locale-gen
 echo -e "127.0.0.1\tlocalhost" > /etc/hosts
 echo -e "::1\t\tlocalhost" >> /etc/hosts
